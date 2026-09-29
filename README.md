@@ -1,6 +1,6 @@
 # Pronto-Socorro · versões de teste
 
-Versões de teste do sistema de pronto-socorro, usadas para experimentar melhorias antes da entrega. A versão entregue está em [TrabalhoProntoSocorro](https://github.com/GeovanaBlasius/TrabalhoProntoSocorro).
+Versões de teste do sistema de pronto-socorro, usadas para experimentar melhorias antes da entrega. A versão entregue está em [Pronto-Socorro](https://github.com/GeovanaBlasius/Pronto-Socorro).
 
 **Disciplina:** Programação Orientada a Objetos I  
 **Tecnologias:** Java
